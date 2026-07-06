@@ -1,2 +1,2 @@
 # git-demo
-Learning about git and github .
+Learning about git & github .
